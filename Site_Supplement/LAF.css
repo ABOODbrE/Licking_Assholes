@@ -1390,7 +1390,9 @@
 /*============================================================================*/
 /* ============================ 4- End Thumbinal_Videos CSS ===============================*/
 /*============================================================================*/
-
+.widget-title{
+    color:white;
+}
 /* ========================== Start Video.php ==================================*/
 
 /* =====================================================
@@ -1403,8 +1405,8 @@
 
    .EPV {
        width: 100%;
-       max-width: 1400px;
-       margin: 0 auto;
+       max-width: 880px;
+       margin: 1 0 auto;
        padding: 20px;
        box-sizing: border-box;
        color: #fff;
@@ -1590,12 +1592,14 @@
        margin: 0;
 
        color: #ddd;
-       font-size: 15px;
+       font-size: 20px;
        line-height: 1.8;
 
        word-break: break-word;
    }
-
+.P_Desc_Text{
+   font-size:20px;
+}
 
    /* =========================================================
       Categories / Tags
@@ -1673,9 +1677,10 @@
 
 .Related_Video1 {
     width: 100%;
-    max-width: 1400px;
-    margin: 25px auto;
-    padding: 0;
+    max-width: 880px;
+    margin: 1  25px  auto;
+    margin-top:12px;
+    padding:  0;
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
