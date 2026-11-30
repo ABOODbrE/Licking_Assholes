@@ -1,9 +1,10 @@
   .Search_Results {
-            width: 100%;
+            width: 101=0%;
             max-width: 1400px;
             margin: 25px auto;
             padding: 0 15px;
             box-sizing: border-box;
+      color:white;
         }
 .H1_Search_Results,.P_Search_Edit,.P_Search_Results_Text {
   color:white;
