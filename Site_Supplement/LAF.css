@@ -2754,3 +2754,43 @@
  <link rel="stylesheet" href="../LAF.css">
 في كل الصفحات المطلوبة
 */
+.EPV_ADS_LEFT {
+    margin-right:185px;
+    display: flex;
+    flex-direction: row;
+    direction: ltr;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.EPV {
+    flex: 1;
+    min-width: 0;
+}
+
+.Div_Ads_Video {
+    width: 160px;
+    flex-shrink: 0;
+}
+
+/* الكمبيوتر فقط */
+@media (min-width: 1025px) {
+    .Video_Container {
+        display: flex;
+    }
+}
+
+/* الموبايل والتابلت */
+@media (max-width: 1024px) {
+    .EPV_ADS_LEFT{width:100%;}
+    .D_Ads_Under_Player_Video{width:;}
+    .Aw_Ads_Under_Player_Video{width:;}
+    .Div_Ads_Video {
+        display: none !important;
+    }
+
+    .Video_Container {
+        display: block;
+    }
+}
