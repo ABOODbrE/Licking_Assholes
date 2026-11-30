@@ -5,7 +5,9 @@
             padding: 0 15px;
             box-sizing: border-box;
         }
-
+.H1_Search_Results,.P_Search_Edit,.P_Search_Results_Text {
+  color:white;
+}
         .Search_Results_Grid {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
